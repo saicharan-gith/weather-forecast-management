@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "appId": "eb61794b-c5b6-4281-81a8-815133cf4e39",
+  "appDisplayName": "Sky Forecast App",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "a7929ab4-c18a-edbc-a5c5-164f6284b5db",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "locations": {
+          "entitySetName": "fl_locations",
+          "logicalName": "fl_location",
+          "isHidden": false
+        },
+        "weathervariables": {
+          "entitySetName": "fl_weathervariables",
+          "logicalName": "fl_weathervariable",
+          "isHidden": false
+        },
+        "forecastrunhistories": {
+          "entitySetName": "fl_forecastrunhistories",
+          "logicalName": "fl_forecastrunhistory",
+          "isHidden": false
+        },
+        "forecastrecords": {
+          "entitySetName": "fl_forecastrecords",
+          "logicalName": "fl_forecastrecord",
+          "isHidden": false
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}
